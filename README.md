@@ -52,3 +52,4 @@ Here are some I have:
 <a href="https://boxy.neocities.org/" target="_blank"><picture><source srcset="https://boxy.neocities.org/images/ggWebp.webp" type="image/webp"><img src="https://boxy.neocities.org/images/ggPng.png"></picture></a>
 ![skid](assets/IMG_2441.png)
 ![comp](assets/IMG_2445.gif)
+![hehe](assets/IMG_0220.gif)
