@@ -57,6 +57,6 @@ Here are some I have:
 ![hyrhrhr](assets/IMG_0256.gif)
 ![heh](assets/IMG_2442.webp)
 <a href = "https://kernel.org">
-  <img src = "">
+  <img src = "assets/IMG_2447.gif">
 </a>
 
