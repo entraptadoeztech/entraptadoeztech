@@ -48,3 +48,4 @@ Here are some I have:
 </a>
 ![lol](assets/IMG_2439.png)
 <a href="https://boxy.neocities.org/" target="_blank"><picture><source srcset="https://boxy.neocities.org/images/ggWebp.webp" type="image/webp"><img src="https://boxy.neocities.org/images/ggPng.png"></picture></a>
+![skid](assets/IMG_2441.png)
