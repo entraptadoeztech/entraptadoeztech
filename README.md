@@ -71,3 +71,4 @@ Here are some I have:
 ![autistic](assets/IMG_0178.gif)
 ![a](assets/IMG_0183.png)
 ![](assets/IMG_0185.png)
+![leaf](assets/IMG_0186.gif)
