@@ -68,3 +68,4 @@ Here are some I have:
 ![dhd](assets/IMG_0237.gif)
 ![dork](assets/IMG_0208.gif)
 ![hrhd](assets/IMG_0182.gif)
+![autistic](assets/IMG_0178.gif)
