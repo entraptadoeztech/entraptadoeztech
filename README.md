@@ -14,6 +14,7 @@ Here are some ideas to get you started:
 -->
 ## About me
 My online name is entraptadoeztech and of course I mess around with tech stuff!
+![entrapta](IMG_1376.gif)
 ### My pronouns 
 I am a female, thus my pronouns are feminine!
 ### Hobbies 
