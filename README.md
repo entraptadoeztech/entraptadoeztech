@@ -42,3 +42,4 @@ Here are some I have:
 
 ![something](assets/IMG_2438.jpeg)
 ![bro](assets/IMG_2435.jpeg)
+![foxyyy](assets/IMG_2436.webp)
