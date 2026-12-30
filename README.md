@@ -32,9 +32,9 @@ Here are some I have:
 
 ## Buttons!
 <a href = "https://velzie.rip/">
-<img src = "assets/IMG_2433.jpeg" style = "height:100px width:70px">
+<img src = "assets/IMG_0266.png" style = "height:100px width:70px">
 </a>
 <br>
 <a href = "https://join.opsonnet.nya.je/">
-<img src = "assets/IMG_2433.jpeg" style = "height:100px width:70px">
+<img src = "assets/IMG_2433.jpeg" style = "width:100px">
 </a>
