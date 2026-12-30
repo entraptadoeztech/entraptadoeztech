@@ -14,7 +14,9 @@ Here are some ideas to get you started:
 -->
 ## About me
 My online name is entraptadoeztech and of course I mess around with tech stuff!
+
 ![entrapta](IMG_1376.gif)
+
 ### My pronouns 
 I am a female, thus my pronouns are feminine!
 ### Hobbies 
@@ -49,3 +51,4 @@ Here are some I have:
 ![lol](assets/IMG_2439.png)
 <a href="https://boxy.neocities.org/" target="_blank"><picture><source srcset="https://boxy.neocities.org/images/ggWebp.webp" type="image/webp"><img src="https://boxy.neocities.org/images/ggPng.png"></picture></a>
 ![skid](assets/IMG_2441.png)
+![comp](assets/IMG_2445.gif)
